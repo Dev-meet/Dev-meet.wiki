@@ -1,3 +1,5 @@
 Welcome to the Dev-meet wiki!
 
-### Our main page! [https://dev-meet.github.io/Dev-meet/](Dev-Meet! )
+## Our main page! 
+
+###[Dev Meet!](https://dev-meet.github.io/Dev-meet/)
